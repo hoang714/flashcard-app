@@ -55,7 +55,7 @@
     .sidebar-toggle { min-width: 38px; min-height: 38px; width: 38px; height: 38px; padding: 0; border: 1px solid #2e3c55; background: #141e31; color: #dce6fb; flex: 0 0 38px; cursor: pointer; border-radius: 8px;}
     .sidebar.is-collapsed .sidebar-toggle { width: 34px; height: 34px; min-width: 34px; min-height: 34px; flex-basis: 34px; font-size: 13px; }
     .sidebar-toggle:hover { background: #202c43; }
-    
+
     .sidebar-action {
       width: 100%; justify-content: flex-start; min-height: 42px; padding: 10px 12px;
       border: 1px solid #2e3d58; background: #141e31; color: #e4eaff; font-weight: 700; cursor: pointer; border-radius: 10px; display: flex; align-items: center;
@@ -67,7 +67,7 @@
     .sidebar-action.settings-side { background: #1d2538; border-color: #3b4d6b; color: #cbd5e1; }
     .sidebar-action.settings-side:hover { background: #29354d; color: #fff; }
     .side-expanded { min-width: 0; white-space: nowrap;}
-    
+
     .folder-section { display: flex; flex-direction: column; flex: 1; min-height: 100px; min-width: 0; border-top: 1px solid #25324a; padding-top: 12px; }
     .folder-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 5px; margin-bottom: 8px; color: #97a7c2; font-size: 11px; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
     .folder-count { color: #c7d2fe; background: #23294d; border: 1px solid #393f6e; padding: 2px 7px; border-radius: 999px; font-size: 11px; letter-spacing: 0; }
@@ -80,10 +80,10 @@
     .folder-file-name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
     .folder-file-path { display: block; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #73839e; font-size: 10px; font-weight: 450; }
     .folder-empty { margin: 6px 4px; color: #73839e; font-size: 12px; line-height: 1.7; }
-    
+
     .sidebar-bottom { border-top: 1px solid #25324a; padding-top: 10px; display: flex; flex-direction: column; gap: 8px; }
     .sidebar-status { padding: 2px 4px 0; min-height: 18px; color: #8190aa; font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
-    
+
     .sidebar.is-collapsed .brand-copy,
     .sidebar.is-collapsed .side-expanded,
     .sidebar.is-collapsed .folder-section,
@@ -94,7 +94,7 @@
     .sidebar.is-collapsed .sidebar-action .side-icon { margin-right: 0;}
     .sidebar.is-collapsed .sidebar-action .side-text { display: none; }
     .sidebar.is-collapsed .sidebar-bottom { margin-top: auto; }
-    
+
     .app { width: min(960px, 100%); max-width: 960px; flex: 1; min-width: 0; margin: 0 auto; padding: 30px 24px 24px; }
     header { text-align: center; margin-bottom: 22px; }
     .eyebrow {
@@ -106,7 +106,7 @@
     }
     h1 { margin: 14px 0 7px; font-size: clamp(28px, 5vw, 38px); letter-spacing: -.04em; }
     .subtitle { margin: 0; color: var(--muted); line-height: 1.6; }
-    
+
     .panel {
       overflow: hidden; background: rgba(17, 26, 43, .96); border: 1px solid var(--line);
       border-radius: 24px; box-shadow: var(--shadow);
@@ -134,7 +134,6 @@
     .progress { height: 6px; background: #263149; border-radius: 999px; overflow: hidden; margin-bottom: 24px; }
     .progress-fill { height: 100%; width: 0%; border-radius: inherit; background: linear-gradient(90deg, #818cf8, #22d3ee); transition: width .22s ease; }
 
-    /* Flashcard */
     .word-area { min-height: 265px; padding: 0; background: transparent; border: 0; perspective: 1200px; }
     .word-area.is-empty {
       display: flex; align-items: center; justify-content: center;
@@ -222,8 +221,7 @@
     .quiz-direction { color:#a5b4fc; font-size:13px; font-weight:750; text-transform:uppercase; letter-spacing:.07em; }
     .quiz-prompt { font-size:clamp(30px,6vw,52px); font-weight:850; line-height:1.25; overflow-wrap:anywhere; margin:22px 0; }
     .quiz-prompt.is-blind { font-size:clamp(22px,4.5vw,36px); color:#818cf8; opacity:.85; }
-    
-    /* Gợi ý đếm giờ */
+
     .quiz-timer-box {
       margin: 12px auto 6px;
       padding: 7px 14px;
@@ -281,7 +279,6 @@
     .legend-item strong { font-size:16px; font-variant-numeric:tabular-nums; }
     .chart-note { margin:14px 0 0; color:var(--muted); text-align:center; line-height:1.7; font-size:13px; }
 
-    /* Modals */
     .modal-backdrop { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 18px; background: rgba(2, 6, 16, .78); backdrop-filter: blur(7px); }
     .merge-modal, .settings-modal { width: min(600px, 100%); max-height: min(86vh, 780px); display: flex; flex-direction: column; border: 1px solid #34415e; border-radius: 20px; background: #111a2b; box-shadow: 0 25px 90px #0009; overflow: hidden; }
     .modal-header { padding: 20px 22px 15px; border-bottom: 1px solid #29364d; display: flex; align-items: flex-start; gap: 12px; }
@@ -289,7 +286,7 @@
     .modal-heading h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.02em; }
     .modal-heading p { margin: 0; color: #9aa8c2; font-size: 13px; line-height: 1.6; }
     .icon-close { flex: 0 0 38px; width: 38px; min-height: 38px; height: 38px; padding: 0; background: #1b263b; border: 1px solid #35445e; color: #e7edff; border-radius: 10px; cursor: pointer;}
-    
+
     .settings-body { padding: 20px 22px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; }
     .form-group { display: flex; flex-direction: column; gap: 8px; text-align: left; }
     .form-group label { font-size: 13px; font-weight: 750; color: #cbd5e1; }
@@ -315,6 +312,98 @@
     .merge-empty { margin: 18px 10px; text-align: center; color: #9aa8c2; font-size: 13px; line-height: 1.8; }
     .merge-selected-count { color: #9aa8c2; font-size: 12px; margin-right: auto; }
 
+    .auth-backdrop {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(99,102,241,.2), transparent 28rem),
+        radial-gradient(circle at 85% 85%, rgba(14,165,233,.12), transparent 26rem),
+        var(--bg);
+    }
+    .auth-card {
+      width: min(410px, 100%);
+      padding: 28px 24px;
+      border-radius: 22px;
+      background: rgba(17, 26, 43, .97);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .auth-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #c7d2fe;
+      border: 1px solid #353d70;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .auth-header h2 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--ink);
+    }
+    .auth-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .auth-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .auth-field label {
+      font-size: 13px;
+      font-weight: 700;
+      color: #cbd5e1;
+    }
+    .auth-field input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid #3a4b67;
+      background: #0b1220;
+      color: var(--ink);
+      font: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+    .auth-field input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(129,140,248,.25);
+    }
+    .auth-btn {
+      width: 100%;
+      min-height: 44px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--accent-dark);
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .auth-btn:hover {
+      background: #4f46e5;
+    }
+    .auth-error {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #3a2028;
+      color: var(--red);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
     @media(max-width:560px){
       .keyboard{grid-template-columns:repeat(7,minmax(0,1fr));}
       .learning-lists{grid-template-columns:1fr;}
@@ -335,267 +424,425 @@
   </style>
 </head>
 <body>
-  <div class="app-shell">
-    <aside id="sidebar" class="sidebar" aria-label="Quản lý bài học">
-      <div class="sidebar-top">
-        <div class="brand-mark" aria-label="MTA-KR"><img id="brandLogo" src="Logo_MTA_new.png" alt="Logo"></div>
-        <div class="brand-copy">
-          <strong id="sidebarBrandTitle">Flashcard Study</strong>
-          <small id="sidebarBrandLang">Ngôn ngữ: Tiếng Hàn</small>
-        </div>
-        <button id="sidebarToggleBtn" class="sidebar-toggle" type="button" aria-label="Thu gọn thanh bên" title="Thu gọn thanh bên">◀</button>
+  <div id="loginScreen" class="auth-backdrop">
+    <form id="loginForm" class="auth-card" autocomplete="off">
+      <div class="auth-header">
+        <span class="auth-badge">🔒 Khu vực học tập</span>
+        <h2>Đăng nhập hệ thống</h2>
+        <p>Mỗi tài khoản chỉ duy trì 1 phiên đăng nhập hoạt động tại một thời điểm.</p>
       </div>
 
-      <input id="folderInput" type="file" accept=".txt,text/plain" webkitdirectory directory multiple />
-      
-      <button id="importFolderBtn" class="sidebar-action primary-side" type="button" title="Nhập thư mục">
-        <span class="side-icon" aria-hidden="true">📂</span><span class="side-text side-expanded">Nhập thư mục</span>
-      </button>
-      <button id="importDriveBtn" class="sidebar-action" type="button" title="Tải danh sách bài học từ Google Drive">
-        <span class="side-icon" aria-hidden="true">☁️</span><span class="side-text side-expanded">Nhập từ Google Drive</span>
-      </button>
-      <button id="importFileBtn" class="sidebar-action" type="button" title="Nhập tệp .txt">
-        <span class="side-icon" aria-hidden="true">📄</span><span class="side-text side-expanded">Nhập tệp .txt</span>
-      </button>
-
-      <section class="folder-section" aria-label="Các tệp trong thư mục">
-        <div class="folder-heading"><span class="side-expanded">Tệp bài học</span><span id="folderCount" class="folder-count">0</span></div>
-        <div id="folderFileList" class="folder-file-list">
-          <p id="folderEmpty" class="folder-empty">Đang kiểm tra Google Drive… Nếu chưa có bài, chọn “Nhập thư mục” hoặc vào ⚙️ Cài đặt để cập nhật Folder ID.</p>
-        </div>
-      </section>
-
-      <div class="sidebar-bottom">
-        <button id="mergeLessonsBtn" class="sidebar-action" type="button" title="Ghép nhiều bài học">
-          <span class="side-icon" aria-hidden="true">🧩</span><span class="side-text side-expanded">Ghép bài</span>
-        </button>
-        <button id="sidebarSettingsBtn" class="sidebar-action settings-side" type="button" title="Cài đặt ngôn ngữ và Google Drive">
-          <span class="side-icon" aria-hidden="true">⚙️</span><span class="side-text side-expanded">Cài đặt</span>
-        </button>
-        <div id="sidebarStatus" class="sidebar-status" role="status">Các tệp chỉ được đọc trên thiết bị của bạn.</div>
+      <div class="auth-field">
+        <label for="loginUsername">Tên đăng nhập</label>
+        <input id="loginUsername" type="text" required placeholder="Nhập tài khoản được cấp" />
       </div>
-    </aside>
 
-    <main class="app">
-      <header>
-        <div id="eyebrowBadge" class="eyebrow">🇰🇷 Korean Flashcards</div>
-        <h1 id="pageMainHeading">Học từ vựng tiếng Hàn</h1>
-        <p id="pageMainSubtitle" class="subtitle">Chọn bài từ thanh bên, học từng thẻ hoặc kiểm tra chính tả và nghĩa tiếng Việt.</p>
-      </header>
+      <div class="auth-field">
+        <label for="loginPassword">Mật khẩu</label>
+        <input id="loginPassword" type="password" required placeholder="Nhập mật khẩu" />
+      </div>
 
-      <section class="panel" aria-label="Trình học từ vựng">
-        <div class="toolbar">
-          <input id="txtFile" type="file" accept=".txt,text/plain" />
-          <span id="filename" class="filename">Chưa chọn file</span>
-          <!-- Nút lật mặt thẻ ở chế độ Flashcard -->
-          <button id="cardSideBtn" class="secondary" type="button" aria-pressed="false">🔤 Mặt trước: Tiếng Hàn</button>
-          <!-- NÚT ẨN TỪ / CHỈ NGHE ĐỌC (HIỂN THỊ KHI Ở CHẾ ĐỘ KIỂM TRA) -->
-          <button id="quizBlindAudioBtn" class="secondary" type="button" aria-pressed="false" hidden title="Ẩn từ hiển thị, chỉ nghe phát âm để làm bài">🎧 Ẩn từ: Tắt</button>
-          <button id="autoSpeakBtn" class="secondary" type="button" aria-pressed="true">🔊 Tự động đọc: Bật</button>
-          <button id="shuffleBtn" class="secondary" type="button" aria-pressed="true">🔀 Xáo trộn: Bật</button>
-          <button id="quickSettingsBtn" class="secondary" type="button" title="Cài đặt ngôn ngữ & Drive">⚙️ Cài đặt</button>
+      <button id="loginSubmitBtn" type="submit" class="auth-btn">Đăng nhập</button>
+      <p id="loginError" class="auth-error" role="alert" hidden></p>
+    </form>
+  </div>
+
+  <div id="studyApp" hidden>
+    <div class="app-shell">
+      <aside id="sidebar" class="sidebar" aria-label="Quản lý bài học">
+        <div class="sidebar-top">
+          <div class="brand-mark" aria-label="MTA-KR"><img id="brandLogo" src="Logo_MTA_new.png" alt="Logo"></div>
+          <div class="brand-copy">
+            <strong id="sidebarBrandTitle">Flashcard Study</strong>
+            <small id="sidebarBrandLang">Ngôn ngữ: Tiếng Hàn</small>
+          </div>
+          <button id="sidebarToggleBtn" class="sidebar-toggle" type="button" aria-label="Thu gọn thanh bên" title="Thu gọn thanh bên">◀</button>
         </div>
 
-        <div class="content">
-          <div class="mode-tabs" role="tablist" aria-label="Chế độ học">
-            <button id="flashcardModeBtn" class="secondary mode-tab active" type="button" aria-pressed="true">🃏 Chế độ thẻ</button>
-            <button id="quizModeBtn" class="secondary mode-tab" type="button" aria-pressed="false">✍️ Chế độ kiểm tra</button>
+        <input id="folderInput" type="file" accept=".txt,text/plain" webkitdirectory directory multiple />
+
+        <button id="importFolderBtn" class="sidebar-action primary-side" type="button" title="Nhập thư mục">
+          <span class="side-icon" aria-hidden="true">📂</span><span class="side-text side-expanded">Nhập thư mục</span>
+        </button>
+        <button id="importDriveBtn" class="sidebar-action" type="button" title="Tải danh sách bài học từ Google Drive">
+          <span class="side-icon" aria-hidden="true">☁️</span><span class="side-text side-expanded">Nhập từ Google Drive</span>
+        </button>
+        <button id="importFileBtn" class="sidebar-action" type="button" title="Nhập tệp .txt">
+          <span class="side-icon" aria-hidden="true">📄</span><span class="side-text side-expanded">Nhập tệp .txt</span>
+        </button>
+
+        <section class="folder-section" aria-label="Các tệp trong thư mục">
+          <div class="folder-heading"><span class="side-expanded">Tệp bài học</span><span id="folderCount" class="folder-count">0</span></div>
+          <div id="folderFileList" class="folder-file-list">
+            <p id="folderEmpty" class="folder-empty">Đang kiểm tra Google Drive… Nếu chưa có bài, chọn “Nhập thư mục” hoặc vào ⚙️ Cài đặt để cập nhật Folder ID.</p>
+          </div>
+        </section>
+
+        <div class="sidebar-bottom">
+          <button id="mergeLessonsBtn" class="sidebar-action" type="button" title="Ghép nhiều bài học">
+            <span class="side-icon" aria-hidden="true">🧩</span><span class="side-text side-expanded">Ghép bài</span>
+          </button>
+          <button id="sidebarSettingsBtn" class="sidebar-action settings-side" type="button" title="Cài đặt ngôn ngữ và Google Drive">
+            <span class="side-icon" aria-hidden="true">⚙️</span><span class="side-text side-expanded">Cài đặt</span>
+          </button>
+          <div id="sidebarStatus" class="sidebar-status" role="status">Các tệp chỉ được đọc trên thiết bị của bạn.</div>
+        </div>
+      </aside>
+
+      <main class="app">
+        <header>
+          <div id="eyebrowBadge" class="eyebrow">🇰🇷 Korean Flashcards</div>
+          <h1 id="pageMainHeading">Học từ vựng tiếng Hàn</h1>
+          <p id="pageMainSubtitle" class="subtitle">Chọn bài từ thanh bên, học từng thẻ hoặc kiểm tra chính tả và nghĩa tiếng Việt.</p>
+        </header>
+
+        <section class="panel" aria-label="Trình học từ vựng">
+          <div class="toolbar">
+            <input id="txtFile" type="file" accept=".txt,text/plain" />
+            <span id="filename" class="filename">Chưa chọn file</span>
+            <button id="cardSideBtn" class="secondary" type="button" aria-pressed="false">🔤 Mặt trước: Tiếng Hàn</button>
+            <button id="quizBlindAudioBtn" class="secondary" type="button" aria-pressed="false" hidden title="Ẩn từ hiển thị, chỉ nghe phát âm để làm bài">🎧 Ẩn từ: Tắt</button>
+            <button id="autoSpeakBtn" class="secondary" type="button" aria-pressed="true">🔊 Tự động đọc: Bật</button>
+            <button id="shuffleBtn" class="secondary" type="button" aria-pressed="true">🔀 Xáo trộn: Bật</button>
+            <button id="quickSettingsBtn" class="secondary" type="button" title="Cài đặt ngôn ngữ & Drive">⚙️ Cài đặt</button>
           </div>
 
-          <!-- Chế độ Flashcard -->
-          <div id="flashcardMode">
-            <div class="status-row">
-              <span id="stateLabel">Sẵn sàng học</span>
-              <span id="counter" class="counter">0 / 0</span>
-            </div>
-            <div class="progress" aria-label="Tiến độ lượt học"><div id="progressFill" class="progress-fill"></div></div>
-
-            <div id="wordArea" class="word-area is-empty" aria-live="polite">
-              <div class="empty">Chọn file văn bản có định dạng mỗi dòng là<br><strong>từ_vựng : nghĩa tiếng Việt</strong><br>để bắt đầu học.</div>
-            </div>
-            <p id="stats" class="stats">Từ mới: 0 · Cần ôn: 0 · Đã thuộc: 0</p>
-
-            <div id="studyActions" class="actions">
-              <button id="replayBtn" class="secondary" type="button" disabled>🔊 Nghe lại <kbd>V</kbd></button>
-              <button id="copyWordBtn" class="secondary" type="button" disabled title="Sao chép từ">📋 Sao chép</button>
-              <button id="undoLastBtn" class="secondary card-undo" type="button" disabled title="Quay lại thẻ vừa đánh dấu">↩ Trở lại</button>
-              <button id="reviewBtn" class="review" type="button" disabled>↶ Chưa nhớ <kbd>←</kbd></button>
-              <button id="masteredBtn" class="primary" type="button" disabled>✓ Đã thuộc <kbd>→</kbd></button>
+          <div class="content">
+            <div class="mode-tabs" role="tablist" aria-label="Chế độ học">
+              <button id="flashcardModeBtn" class="secondary mode-tab active" type="button" aria-pressed="true">🃏 Chế độ thẻ</button>
+              <button id="quizModeBtn" class="secondary mode-tab" type="button" aria-pressed="false">✍️ Chế độ kiểm tra</button>
             </div>
 
-            <div id="completionActions" class="actions completion-actions" hidden>
-              <button id="undoLastBtnEnd" class="secondary card-undo" type="button" disabled title="Quay lại thẻ vừa đánh dấu">↩ Trở lại</button>
-              <button id="reviewMissedBtn" class="review" type="button" disabled>↶ Ôn lại từ chưa nhớ</button>
-              <button id="restartBtn" class="primary" type="button" disabled>⟳ Học lại từ đầu</button>
-            </div>
-
-            <p class="hint">Nhấp vào thẻ hoặc bấm <kbd>Space</kbd> để lật · <kbd>←</kbd> Chưa nhớ · <kbd>→</kbd> Đã thuộc · <kbd>V</kbd> Nghe lại</p>
-            <p id="message" class="message" role="status"></p>
-          </div>
-
-          <!-- Chế độ Kiểm tra (Quiz) -->
-          <div id="quizMode" hidden>
-            <div class="status-row">
-              <span id="quizStateLabel">Đang kiểm tra</span>
-              <span id="quizCounter" class="counter">0 / 0</span>
-            </div>
-            <div class="progress"><div id="quizProgressFill" class="progress-fill"></div></div>
-            <div class="quiz-tools" style="margin:0 0 12px">
-              <button id="foreignToViBtn" class="secondary" type="button" aria-pressed="true">Ngoại ngữ → Việt</button>
-              <button id="viToForeignBtn" class="secondary" type="button" aria-pressed="false">Việt → Ngoại ngữ</button>
-            </div>
-            <div class="quiz-box">
-              <div id="quizDirectionLabel" class="quiz-direction">Ngoại ngữ → Tiếng Việt</div>
-              <div id="quizPrompt" class="quiz-prompt">Chọn file .txt để bắt đầu</div>
-
-              <!-- Hộp đồng hồ đếm ngược gợi ý & hiển thị gợi ý -->
-              <div id="quizTimerBox" class="quiz-timer-box" hidden>
-                <span id="quizTimerIcon">⏱️</span>
-                <span id="quizTimerText">Gợi ý sau: <span id="quizTimerCount" class="timer-sec">5s</span></span>
+            <div id="flashcardMode">
+              <div class="status-row">
+                <span id="stateLabel">Sẵn sàng học</span>
+                <span id="counter" class="counter">0 / 0</span>
               </div>
-              <div id="quizHintStream" class="quiz-hint-stream" hidden aria-live="polite"></div>
+              <div class="progress" aria-label="Tiến độ lượt học"><div id="progressFill" class="progress-fill"></div></div>
 
-              <div id="quizAnswerReveal" class="quiz-answer-reveal" hidden aria-live="polite"></div>
-              <button id="quizSpeakBtn" class="secondary" type="button">🔊 Nghe phát âm</button>
-              <form id="quizForm">
-                <input id="quizAnswer" class="quiz-input" type="text" autocomplete="off" placeholder="Nhập câu trả lời rồi nhấn Enter" disabled />
-                <div id="virtualKeyboard" class="keyboard" hidden aria-label="Bàn phím ký tự"></div>
-                <div class="quiz-tools">
-                  <button id="checkAnswerBtn" class="primary" type="submit" disabled>Kiểm tra ↵</button>
+              <div id="wordArea" class="word-area is-empty" aria-live="polite">
+                <div class="empty">Chọn file văn bản có định dạng mỗi dòng là<br><strong>từ_vựng : nghĩa tiếng Việt</strong><br>để bắt đầu học.</div>
+              </div>
+              <p id="stats" class="stats">Từ mới: 0 · Cần ôn: 0 · Đã thuộc: 0</p>
+
+              <div id="studyActions" class="actions">
+                <button id="replayBtn" class="secondary" type="button" disabled>🔊 Nghe lại <kbd>V</kbd></button>
+                <button id="copyWordBtn" class="secondary" type="button" disabled title="Sao chép từ">📋 Sao chép</button>
+                <button id="undoLastBtn" class="secondary card-undo" type="button" disabled title="Quay lại thẻ vừa đánh dấu">↩ Trở lại</button>
+                <button id="reviewBtn" class="review" type="button" disabled>↶ Chưa nhớ <kbd>←</kbd></button>
+                <button id="masteredBtn" class="primary" type="button" disabled>✓ Đã thuộc <kbd>→</kbd></button>
+              </div>
+
+              <div id="completionActions" class="actions completion-actions" hidden>
+                <button id="undoLastBtnEnd" class="secondary card-undo" type="button" disabled title="Quay lại thẻ vừa đánh dấu">↩ Trở lại</button>
+                <button id="reviewMissedBtn" class="review" type="button" disabled>↶ Ôn lại từ chưa nhớ</button>
+                <button id="restartBtn" class="primary" type="button" disabled>⟳ Học lại từ đầu</button>
+              </div>
+
+              <p class="hint">Nhấp vào thẻ hoặc bấm <kbd>Space</kbd> để lật · <kbd>←</kbd> Chưa nhớ · <kbd>→</kbd> Đã thuộc · <kbd>V</kbd> Nghe lại</p>
+              <p id="message" class="message" role="status"></p>
+            </div>
+
+            <div id="quizMode" hidden>
+              <div class="status-row">
+                <span id="quizStateLabel">Đang kiểm tra</span>
+                <span id="quizCounter" class="counter">0 / 0</span>
+              </div>
+              <div class="progress"><div id="quizProgressFill" class="progress-fill"></div></div>
+              <div class="quiz-tools" style="margin:0 0 12px">
+                <button id="foreignToViBtn" class="secondary" type="button" aria-pressed="true">Ngoại ngữ → Việt</button>
+                <button id="viToForeignBtn" class="secondary" type="button" aria-pressed="false">Việt → Ngoại ngữ</button>
+              </div>
+              <div class="quiz-box">
+                <div id="quizDirectionLabel" class="quiz-direction">Ngoại ngữ → Tiếng Việt</div>
+                <div id="quizPrompt" class="quiz-prompt">Chọn file .txt để bắt đầu</div>
+
+                <div id="quizTimerBox" class="quiz-timer-box" hidden>
+                  <span id="quizTimerIcon">⏱️</span>
+                  <span id="quizTimerText">Gợi ý sau: <span id="quizTimerCount" class="timer-sec">5s</span></span>
                 </div>
-              </form>
-              <div id="quizFeedback" class="quiz-feedback" hidden role="status"></div>
-              <section id="quizCompletionReport" class="quiz-completion-report" hidden aria-label="Bảng đánh giá lượt kiểm tra">
-                <h3>📊 Đánh giá kết quả lượt kiểm tra</h3>
-                <div class="chart-row">
-                  <div id="quizPieChart" class="pie-chart" role="img" aria-label="Biểu đồ tròn tỷ lệ trả lời đúng và sai"></div>
-                  <div class="chart-legend">
-                    <div class="legend-item"><span class="legend-dot correct"></span><span>Trả lời đúng</span><strong id="quizCorrectPercent">0%</strong></div>
-                    <div class="legend-item"><span class="legend-dot wrong"></span><span>Trả lời sai</span><strong id="quizWrongPercent">0%</strong></div>
-                    <div class="legend-item"><span></span><span>Số câu đã làm</span><strong id="quizAttemptCount">0</strong></div>
+                <div id="quizHintStream" class="quiz-hint-stream" hidden aria-live="polite"></div>
+
+                <div id="quizAnswerReveal" class="quiz-answer-reveal" hidden aria-live="polite"></div>
+                <button id="quizSpeakBtn" class="secondary" type="button">🔊 Nghe phát âm</button>
+                <form id="quizForm">
+                  <input id="quizAnswer" class="quiz-input" type="text" autocomplete="off" placeholder="Nhập câu trả lời rồi nhấn Enter" disabled />
+                  <div id="virtualKeyboard" class="keyboard" hidden aria-label="Bàn phím ký tự"></div>
+                  <div class="quiz-tools">
+                    <button id="checkAnswerBtn" class="primary" type="submit" disabled>Kiểm tra ↵</button>
                   </div>
-                </div>
-                <p id="quizScoreNote" class="chart-note"></p>
-              </section>
+                </form>
+                <div id="quizFeedback" class="quiz-feedback" hidden role="status"></div>
+                <section id="quizCompletionReport" class="quiz-completion-report" hidden aria-label="Bảng đánh giá lượt kiểm tra">
+                  <h3>📊 Đánh giá kết quả lượt kiểm tra</h3>
+                  <div class="chart-row">
+                    <div id="quizPieChart" class="pie-chart" role="img" aria-label="Biểu đồ tròn tỷ lệ trả lời đúng và sai"></div>
+                    <div class="chart-legend">
+                      <div class="legend-item"><span class="legend-dot correct"></span><span>Trả lời đúng</span><strong id="quizCorrectPercent">0%</strong></div>
+                      <div class="legend-item"><span class="legend-dot wrong"></span><span>Trả lời sai</span><strong id="quizWrongPercent">0%</strong></div>
+                      <div class="legend-item"><span></span><span>Số câu đã làm</span><strong id="quizAttemptCount">0</strong></div>
+                    </div>
+                  </div>
+                  <p id="quizScoreNote" class="chart-note"></p>
+                </section>
+              </div>
+              <p id="quizStats" class="stats">Từ mới: 0 · Cần ôn: 0 · Đã thuộc: 0</p>
+              <div class="learning-lists" aria-label="Danh sách kết quả học tập">
+                <details class="word-list-panel review-list" open>
+                  <summary>Cần ôn (<span id="quizReviewCount">0</span>)</summary>
+                  <ul id="quizReviewList" class="word-list"><li class="list-empty">Chưa có từ cần ôn.</li></ul>
+                </details>
+                <details class="word-list-panel mastered-list" open>
+                  <summary>Đã thuộc (<span id="quizMasteredCount">0</span>)</summary>
+                  <ul id="quizMasteredList" class="word-list"><li class="list-empty">Chưa có từ đã thuộc.</li></ul>
+                </details>
+              </div>
+              <div id="quizCompletionActions" class="actions" hidden>
+                <button id="quizReviewMissedBtn" class="review" type="button">↶ Ôn lại từ chưa nhớ</button>
+                <button id="quizRestartBtn" class="primary" type="button">⟳ Học lại từ đầu</button>
+              </div>
+              <p class="hint">Nhấn <kbd>Enter</kbd> để kiểm tra · Nhấn <kbd>V</kbd> để nghe lại phát âm.</p>
+              <p id="quizMessage" class="message" role="status"></p>
             </div>
-            <p id="quizStats" class="stats">Từ mới: 0 · Cần ôn: 0 · Đã thuộc: 0</p>
-            <div class="learning-lists" aria-label="Danh sách kết quả học tập">
-              <details class="word-list-panel review-list" open>
-                <summary>Cần ôn (<span id="quizReviewCount">0</span>)</summary>
-                <ul id="quizReviewList" class="word-list"><li class="list-empty">Chưa có từ cần ôn.</li></ul>
-              </details>
-              <details class="word-list-panel mastered-list" open>
-                <summary>Đã thuộc (<span id="quizMasteredCount">0</span>)</summary>
-                <ul id="quizMasteredList" class="word-list"><li class="list-empty">Chưa có từ đã thuộc.</li></ul>
-              </details>
-            </div>
-            <div id="quizCompletionActions" class="actions" hidden>
-              <button id="quizReviewMissedBtn" class="review" type="button">↶ Ôn lại từ chưa nhớ</button>
-              <button id="quizRestartBtn" class="primary" type="button">⟳ Học lại từ đầu</button>
-            </div>
-            <p class="hint">Nhấn <kbd>Enter</kbd> để kiểm tra · Nhấn <kbd>V</kbd> để nghe lại phát âm.</p>
-            <p id="quizMessage" class="message" role="status"></p>
           </div>
+        </section>
+        <footer>Web Flashcard học tập</footer>
+      </main>
+    </div>
+
+    <div id="settingsModalBackdrop" class="modal-backdrop" hidden>
+      <section class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+        <div class="modal-header">
+          <div class="modal-heading">
+            <h2 id="settingsModalTitle">⚙️ Cài đặt học tập & Google Drive</h2>
+            <p>Tùy chỉnh ngôn ngữ, gợi ý đếm giờ và liên kết thư mục Google Drive chứa bài học.</p>
+          </div>
+          <button id="closeSettingsBtn" class="icon-close" type="button" aria-label="Đóng">✕</button>
+        </div>
+        <div class="settings-body">
+          <div class="form-group">
+            <label for="settingLangSelect">🌐 Chọn ngôn ngữ muốn học:</label>
+            <select id="settingLangSelect" class="form-control">
+              <option value="ko">🇰🇷 Tiếng Hàn (Korean)</option>
+              <option value="ja">🇯🇵 Tiếng Nhật (Japanese)</option>
+              <option value="zh">🇨🇳 Tiếng Trung (Chinese - Mandarin)</option>
+              <option value="en">🇬🇧 Tiếng Anh (English)</option>
+              <option value="ru">🇷🇺 Tiếng Nga (Russian)</option>
+              <option value="fr">🇫🇷 Tiếng Pháp (French)</option>
+              <option value="de">🇩🇪 Tiếng Đức (German)</option>
+              <option value="es">🇪🇸 Tiếng Tây Ban Nha (Spanish)</option>
+            </select>
+            <small>Hệ thống sẽ tự động đổi giọng phát âm, bàn phím gõ hỗ trợ và giao diện tương ứng.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="settingVoiceSelect">🗣️ Chọn giọng đọc (Text-to-Speech):</label>
+            <select id="settingVoiceSelect" class="form-control">
+              <option value="google-translate" selected>🌐 Google Dịch (Tự nhiên, chuẩn, miễn phí 100%)</option>
+            </select>
+            <small>Google Dịch phát âm chuẩn xác và miễn phí hoàn toàn không cần API Key. Bạn cũng có thể chọn các giọng có sẵn trên thiết bị.</small>
+          </div>
+
+          <div class="form-group" style="padding:12px; background:#182338; border-radius:12px; border:1px solid #2e3e5c;">
+            <label class="checkbox-label" for="settingHintTimerEnabled">
+              <input id="settingHintTimerEnabled" type="checkbox" checked />
+              ⏱️ Bật đếm giờ tự động gợi ý từng chữ (Chế độ kiểm tra)
+            </label>
+            <small>Khi bật, nếu bạn chưa nhập chữ nào, hệ thống sẽ đếm ngược rồi hiện thêm từng nét/chữ cái gợi ý và đếm tiếp. Đếm giờ sẽ dừng ngay khi bạn bắt đầu gõ.</small>
+
+            <div style="margin-top:10px;">
+              <label for="settingHintInterval" style="font-size:12px; font-weight:700;">Khoảng thời gian đếm ngược giữa mỗi chữ (giây):</label>
+              <input id="settingHintInterval" class="form-control" type="number" min="1" max="60" value="5" style="margin-top:4px; max-width:140px;" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="settingDriveFolderId">📁 Google Drive Folder ID:</label>
+            <input id="settingDriveFolderId" class="form-control" type="text" placeholder="Nhập ID thư mục Google Drive" />
+            <small>Là chuỗi ký tự phía sau cụm <code>/folders/</code> trong link chia sẻ Google Drive của bạn.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="settingDriveApiKey">🔑 Google Drive API Key (tùy chọn):</label>
+            <input id="settingDriveApiKey" class="form-control" type="text" placeholder="Nhập Google Cloud API key" />
+            <small>Để trống nếu muốn dùng API key mặc định của hệ thống.</small>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelSettingsBtn" class="secondary" type="button">Hủy</button>
+          <button id="saveSettingsBtn" class="primary" type="button">💾 Lưu cài đặt</button>
         </div>
       </section>
-      <footer>Web Flashcard học tập</footer>
-    </main>
-  </div>
+    </div>
 
-  <!-- Modal Cài đặt (Settings) -->
-  <div id="settingsModalBackdrop" class="modal-backdrop" hidden>
-    <section class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
-      <div class="modal-header">
-        <div class="modal-heading">
-          <h2 id="settingsModalTitle">⚙️ Cài đặt học tập & Google Drive</h2>
-          <p>Tùy chỉnh ngôn ngữ, gợi ý đếm giờ và liên kết thư mục Google Drive chứa bài học.</p>
-        </div>
-        <button id="closeSettingsBtn" class="icon-close" type="button" aria-label="Đóng">✕</button>
-      </div>
-      <div class="settings-body">
-        <div class="form-group">
-          <label for="settingLangSelect">🌐 Chọn ngôn ngữ muốn học:</label>
-          <select id="settingLangSelect" class="form-control">
-            <option value="ko">🇰🇷 Tiếng Hàn (Korean)</option>
-            <option value="ja">🇯🇵 Tiếng Nhật (Japanese)</option>
-            <option value="zh">🇨🇳 Tiếng Trung (Chinese - Mandarin)</option>
-            <option value="en">🇬🇧 Tiếng Anh (English)</option>
-            <option value="ru">🇷🇺 Tiếng Nga (Russian)</option>
-            <option value="fr">🇫🇷 Tiếng Pháp (French)</option>
-            <option value="de">🇩🇪 Tiếng Đức (German)</option>
-            <option value="es">🇪🇸 Tiếng Tây Ban Nha (Spanish)</option>
-          </select>
-          <small>Hệ thống sẽ tự động đổi giọng phát âm, bàn phím gõ hỗ trợ và giao diện tương ứng.</small>
-        </div>
-        
-        <div class="form-group">
-          <label for="settingVoiceSelect">🗣️ Chọn giọng đọc (Text-to-Speech):</label>
-          <select id="settingVoiceSelect" class="form-control">
-            <option value="google-translate" selected>🌐 Google Dịch (Tự nhiên, chuẩn, miễn phí 100%)</option>
-          </select>
-          <small>Google Dịch phát âm chuẩn xác và miễn phí hoàn toàn không cần API Key. Bạn cũng có thể chọn các giọng có sẵn trên thiết bị.</small>
-        </div>
-
-        <!-- Cài đặt gợi ý đếm ngược -->
-        <div class="form-group" style="padding:12px; background:#182338; border-radius:12px; border:1px solid #2e3e5c;">
-          <label class="checkbox-label" for="settingHintTimerEnabled">
-            <input id="settingHintTimerEnabled" type="checkbox" checked />
-            ⏱️ Bật đếm giờ tự động gợi ý từng chữ (Chế độ kiểm tra)
-          </label>
-          <small>Khi bật, nếu bạn chưa nhập chữ nào, hệ thống sẽ đếm ngược rồi hiện thêm từng nét/chữ cái gợi ý và đếm tiếp. Đếm giờ sẽ dừng ngay khi bạn bắt đầu gõ.</small>
-          
-          <div style="margin-top:10px;">
-            <label for="settingHintInterval" style="font-size:12px; font-weight:700;">Khoảng thời gian đếm ngược giữa mỗi chữ (giây):</label>
-            <input id="settingHintInterval" class="form-control" type="number" min="1" max="60" value="5" style="margin-top:4px; max-width:140px;" />
+    <div id="mergeModalBackdrop" class="modal-backdrop" hidden>
+      <section class="merge-modal" role="dialog" aria-modal="true" aria-labelledby="mergeModalTitle">
+        <div class="modal-header">
+          <div class="modal-heading">
+            <h2 id="mergeModalTitle">🧩 Ghép nhiều bài học</h2>
+            <p>Chọn các tệp .txt trong danh sách. Từ trùng nhau sẽ được gộp lại để không lặp khi học.</p>
           </div>
+          <button id="closeMergeModalBtn" class="icon-close" type="button" aria-label="Đóng cửa sổ">✕</button>
         </div>
-
-        <div class="form-group">
-          <label for="settingDriveFolderId">📁 Google Drive Folder ID:</label>
-          <input id="settingDriveFolderId" class="form-control" type="text" placeholder="Nhập ID thư mục Google Drive" />
-          <small>Là chuỗi ký tự phía sau cụm <code>/folders/</code> trong link chia sẻ Google Drive của bạn.</small>
+        <div class="merge-modal-tools">
+          <button id="selectAllMergeBtn" class="secondary" type="button">Chọn tất cả</button>
+          <button id="clearMergeSelectionBtn" class="secondary" type="button">Bỏ chọn</button>
         </div>
-
-        <div class="form-group">
-          <label for="settingDriveApiKey">🔑 Google Drive API Key (tùy chọn):</label>
-          <input id="settingDriveApiKey" class="form-control" type="text" placeholder="Nhập Google Cloud API key" />
-          <small>Để trống nếu muốn dùng API key mặc định của hệ thống.</small>
+        <div id="mergeFileList" class="merge-file-list">
+          <p class="merge-empty">Hãy nhập một thư mục có chứa các tệp .txt trước.</p>
         </div>
-      </div>
-      <div class="modal-footer">
-        <button id="cancelSettingsBtn" class="secondary" type="button">Hủy</button>
-        <button id="saveSettingsBtn" class="primary" type="button">💾 Lưu cài đặt</button>
-      </div>
-    </section>
-  </div>
-
-  <!-- Modal Ghép bài -->
-  <div id="mergeModalBackdrop" class="modal-backdrop" hidden>
-    <section class="merge-modal" role="dialog" aria-modal="true" aria-labelledby="mergeModalTitle">
-      <div class="modal-header">
-        <div class="modal-heading">
-          <h2 id="mergeModalTitle">🧩 Ghép nhiều bài học</h2>
-          <p>Chọn các tệp .txt trong danh sách. Từ trùng nhau sẽ được gộp lại để không lặp khi học.</p>
+        <div class="modal-footer">
+          <span id="mergeSelectedCount" class="merge-selected-count">Đã chọn 0 tệp</span>
+          <button id="cancelMergeBtn" class="secondary" type="button">Hủy</button>
+          <button id="startMergeBtn" class="primary" type="button" disabled>Ghép và học</button>
         </div>
-        <button id="closeMergeModalBtn" class="icon-close" type="button" aria-label="Đóng cửa sổ">✕</button>
-      </div>
-      <div class="merge-modal-tools">
-        <button id="selectAllMergeBtn" class="secondary" type="button">Chọn tất cả</button>
-        <button id="clearMergeSelectionBtn" class="secondary" type="button">Bỏ chọn</button>
-      </div>
-      <div id="mergeFileList" class="merge-file-list">
-        <p class="merge-empty">Hãy nhập một thư mục có chứa các tệp .txt trước.</p>
-      </div>
-      <div class="modal-footer">
-        <span id="mergeSelectedCount" class="merge-selected-count">Đã chọn 0 tệp</span>
-        <button id="cancelMergeBtn" class="secondary" type="button">Hủy</button>
-        <button id="startMergeBtn" class="primary" type="button" disabled>Ghép và học</button>
-      </div>
-    </section>
+      </section>
+    </div>
   </div>
 
   <script>
     (() => {
+      // SỬA 2 MỤC DƯỚI ĐÂY TRƯỚC KHI LƯU FILE
+      const FIREBASE_DB_URL = 'https://YOUR-PROJECT-ID-default-rtdb.firebaseio.com';
+      const ALLOWED_USERS = {
+        'hocvien01': 'MatKhauCuaBan123',
+        'hoang714': 'KhoaHoc2026'
+      };
+
+      const SESSION_STORAGE_KEY = 'flashcard_active_session_v1';
+      const loginScreen = document.getElementById('loginScreen');
+      const loginForm = document.getElementById('loginForm');
+      const loginUsername = document.getElementById('loginUsername');
+      const loginPassword = document.getElementById('loginPassword');
+      const loginSubmitBtn = document.getElementById('loginSubmitBtn');
+      const loginError = document.getElementById('loginError');
+      const studyApp = document.getElementById('studyApp');
+
+      let watchTimer = null;
+      let appInitialized = false;
+
+      function showError(msg) {
+        loginError.textContent = msg;
+        loginError.hidden = false;
+      }
+
+      function clearError() {
+        loginError.textContent = '';
+        loginError.hidden = true;
+      }
+
+      function getSessionEndpoint(username) {
+        return `${FIREBASE_DB_URL.replace(/\/+$/, '')}/sessions/${encodeURIComponent(username)}.json`;
+      }
+
+      async function writeRemoteSession(username, sessionId) {
+        const res = await fetch(getSessionEndpoint(username), {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            activeSessionId: sessionId,
+            updatedAt: Date.now()
+          })
+        });
+        if (!res.ok) throw new Error('Không thể cập nhật phiên trên máy chủ.');
+      }
+
+      async function readRemoteSession(username) {
+        const res = await fetch(getSessionEndpoint(username), { cache: 'no-store' });
+        if (!res.ok) throw new Error('Không thể kiểm tra phiên đăng nhập.');
+        return res.json();
+      }
+
+      function forceLogout(reasonMessage) {
+        if (watchTimer !== null) {
+          clearInterval(watchTimer);
+          watchTimer = null;
+        }
+        sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        studyApp.hidden = true;
+        loginScreen.hidden = false;
+        loginPassword.value = '';
+        if (reasonMessage) showError(reasonMessage);
+      }
+
+      function startSessionWatcher(username, sessionId) {
+        if (watchTimer !== null) clearInterval(watchTimer);
+        watchTimer = setInterval(async () => {
+          try {
+            const data = await readRemoteSession(username);
+            if (!data || data.activeSessionId !== sessionId) {
+              forceLogout('Tài khoản này vừa được đăng nhập ở thiết bị hoặc phiên khác.');
+            }
+          } catch (_) {}
+        }, 3000);
+      }
+
+      function enterStudyApp(username, sessionId) {
+        clearError();
+        loginScreen.hidden = true;
+        studyApp.hidden = false;
+        startSessionWatcher(username, sessionId);
+        if (!appInitialized && typeof window.initFlashcardStudyApp === 'function') {
+          appInitialized = true;
+          window.initFlashcardStudyApp();
+        }
+      }
+
+      (async () => {
+        try {
+          const saved = JSON.parse(sessionStorage.getItem(SESSION_STORAGE_KEY) || 'null');
+          if (!saved || !saved.username || !saved.sessionId) return;
+          const remote = await readRemoteSession(saved.username);
+          if (remote && remote.activeSessionId === saved.sessionId) {
+            enterStudyApp(saved.username, saved.sessionId);
+          } else {
+            sessionStorage.removeItem(SESSION_STORAGE_KEY);
+          }
+        } catch (_) {
+          sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        }
+      })();
+
+      loginForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        clearError();
+
+        const username = loginUsername.value.trim();
+        const password = loginPassword.value;
+
+        if (!Object.prototype.hasOwnProperty.call(ALLOWED_USERS, username) || ALLOWED_USERS[username] !== password) {
+          showError('Tên đăng nhập hoặc mật khẩu không đúng.');
+          return;
+        }
+
+        if (FIREBASE_DB_URL.includes('YOUR-PROJECT-ID')) {
+          showError('Bạn chưa thay đổi FIREBASE_DB_URL trong mã nguồn.');
+          return;
+        }
+
+        loginSubmitBtn.disabled = true;
+        loginSubmitBtn.textContent = 'Đang xác thực...';
+
+        try {
+          const sessionId = (window.crypto && crypto.randomUUID)
+            ? crypto.randomUUID()
+            : `${Date.now()}_${Math.random().toString(36).slice(2)}`;
+
+          await writeRemoteSession(username, sessionId);
+          sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify({ username, sessionId }));
+          enterStudyApp(username, sessionId);
+        } catch (err) {
+          showError(err.message || 'Lỗi kết nối khi đăng nhập.');
+        } finally {
+          loginSubmitBtn.disabled = false;
+          loginSubmitBtn.textContent = 'Đăng nhập';
+        }
+      });
+    })();
+  </script>
+
+  <script>
+    window.initFlashcardStudyApp = () => {
       const LANGUAGES_CONFIG = {
         ko: { name: 'Tiếng Hàn', code: 'ko-KR', flag: '🇰🇷', badge: '🇰🇷 Korean Flashcards', brand: 'Korea Study', keyboard: 'korean', promptPlaceholder: '한국어로 단어를 입력하세요' },
         ja: { name: 'Tiếng Nhật', code: 'ja-JP', flag: '🇯🇵', badge: '🇯🇵 Japanese Flashcards', brand: 'Japan Study', keyboard: 'japanese', promptPlaceholder: '日本語で単語を入力してください' },
@@ -625,7 +872,6 @@
       let currentDriveFolderId = localStorage.getItem(STORAGE_KEYS.DRIVE_FOLDER) || DEFAULT_DRIVE_FOLDER_ID;
       let currentDriveApiKey = localStorage.getItem(STORAGE_KEYS.DRIVE_API_KEY) || DEFAULT_DRIVE_API_KEY;
 
-      // Cấu hình đếm giờ gợi ý
       let hintTimerEnabled = localStorage.getItem(STORAGE_KEYS.HINT_TIMER_ENABLED) !== 'false';
       let hintIntervalSec = parseInt(localStorage.getItem(STORAGE_KEYS.HINT_INTERVAL) || '5', 10);
       if (isNaN(hintIntervalSec) || hintIntervalSec < 1) hintIntervalSec = 5;
@@ -726,7 +972,6 @@
       const quizRestartBtn = document.getElementById('quizRestartBtn');
       const quizMessage = document.getElementById('quizMessage');
 
-      // Phần tử Timer & Hint
       const quizTimerBox = document.getElementById('quizTimerBox');
       const quizTimerCount = document.getElementById('quizTimerCount');
       const quizTimerText = document.getElementById('quizTimerText');
@@ -739,10 +984,10 @@
       let roundPosition = 0;
       let roundTotal = 0;
       let reviewRound = 0;
-      
+
       let voices = [];
       let activeAudioPlayer = null;
-      
+
       let isFlipped = false;
       let finished = false;
       let shuffleEnabled = true;
@@ -765,7 +1010,6 @@
       let quizCorrectCount = 0;
       let quizWrongCount = 0;
 
-      // Biến lưu trữ các bước gợi ý chữ
       let hintTimerId = null;
       let hintSecondsLeft = 5;
       let hintStepIndex = 0;
@@ -791,7 +1035,7 @@
 
         foreignToViBtn.textContent = `${cfg.name} → Việt`;
         viToForeignBtn.textContent = `Việt → ${cfg.name}`;
-        
+
         updateCardSideButton();
         updateBlindAudioButton();
         buildVirtualKeyboard();
@@ -863,8 +1107,8 @@
         const prefix = cfg.code.split('-')[0].toLowerCase();
         const rawUri = currentVoiceURI.startsWith('local:') ? currentVoiceURI.slice(6) : currentVoiceURI;
         if (rawUri && rawUri !== 'google-translate') {
-           const exactVoice = voices.find(v => v.voiceURI === rawUri);
-           if (exactVoice) return exactVoice;
+          const exactVoice = voices.find(v => v.voiceURI === rawUri);
+          if (exactVoice) return exactVoice;
         }
         return voices.find(v => v.lang.toLowerCase().startsWith(prefix));
       }
@@ -1367,7 +1611,7 @@
           const response = await fetch(url.toString());
           const data = await response.json();
           if (!response.ok) throw new Error(data.error?.message || `HTTP ${response.status}`);
-          
+
           driveFiles = (data.files || []).filter(file =>
             file.mimeType === 'text/plain' || /\.txt$/i.test(file.name)
           );
@@ -1505,7 +1749,7 @@
 
       function openSettingsModal() {
         settingLangSelect.value = currentLangKey;
-        populateVoiceSelect(currentLangKey); 
+        populateVoiceSelect(currentLangKey);
         settingDriveFolderId.value = currentDriveFolderId;
         settingDriveApiKey.value = currentDriveApiKey;
         settingHintTimerEnabled.checked = hintTimerEnabled;
@@ -1657,13 +1901,12 @@
       reviewMissedBtn.addEventListener('click', startReviewRound);
       restartBtn.addEventListener('click', restartFromBeginning);
 
-      // IME Tiếng Hàn & Xử lý âm tiết Hangul
       const CHO_LIST = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
       const JUNG_LIST = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'];
       const JONG_LIST = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ','ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
       const DOUBLE_VOWELS = { 'ㅗㅏ': 'ㅘ', 'ㅗㅐ': 'ㅙ', 'ㅗㅣ': 'ㅚ', 'ㅜㅓ': 'ㅝ', 'ㅜㅔ': 'ㅞ', 'ㅜㅣ': 'ㅟ', 'ㅡㅣ': 'ㅢ' };
       const DOUBLE_JONG = { 'ㄱㅅ': 'ㄳ', 'ㄴㅈ': 'ㄵ', 'ㄴㅎ': 'ㄶ', 'ㄹㄱ': 'ㄺ', 'ㄹㅁ': 'ㄻ', 'ㄹㅂ': 'ㄼ', 'ㄹㅅ': 'ㄽ', 'ㄹㄾ': 'ㄾ', 'ㄹㄿ': 'ㄿ', 'ㄹㅎ': 'ㅀ', 'ㅂㅅ': 'ㅄ' };
-      const SPLIT_DOUBLE_JONG = { 'ㄳ': ['ㄱ','ㅅ'], 'ㄵ': ['ㄴ','ㅈ'], 'ㄶ': ['ㄴ','ㅎ'], 'ㄺ': ['ㄹ','ㄱ'], 'ㄻ': ['ㄹ','ㅁ'], 'ㄼ': ['ㄹ','ㅂ'], 'ㄽ': ['ㄹ','ㅅ'], 'ㄾ': ['ㄹ','ㅌ'], 'ㄿ': ['ㄹ','ㅍ'], 'ㅀ': ['ㄹ','ㅎ'], 'ㅄ': ['ㅂ','ㅅ'] };
+      const SPLIT_DOUBLE_JONG = { 'ㄳ': ['ㄱ','ㅅ'], 'ㄵ': ['ㄴ','ㅈ'], 'ㄶ': ['ㄴ','ㅎ'], 'ㄺ': ['ㄹ','ㄱ'], 'ㄻ': ['ㄹ','ㅁ'], 'ㄼ': ['ㄹ','ㅂ'], 'ㄹㅅ': ['ㄹ','ㅅ'], 'ㄾ': ['ㄹ','ㅌ'], 'ㄿ': ['ㄹ','ㅍ'], 'ㅀ': ['ㄹ','ㅎ'], 'ㅄ': ['ㅂ','ㅅ'] };
       const SPLIT_DOUBLE_VOWEL = { 'ㅘ': ['ㅗ','ㅏ'], 'ㅙ': ['ㅗ','ㅐ'], 'ㅚ': ['ㅗ','ㅣ'], 'ㅝ': ['ㅜ','ㅓ'], 'ㅞ': ['ㅜ','ㅔ'], 'ㅟ': ['ㅜ','ㅣ'], 'ㅢ': ['ㅡ','ㅣ'] };
 
       function isKoreanVowel(ch) { return JUNG_LIST.includes(ch); }
@@ -1684,10 +1927,6 @@
         };
       }
 
-      // Tạo các khung gợi ý theo đúng yêu cầu:
-      // Ví dụ: 맑다 -> ㅁ -> 마 -> 맑 -> 맑ㄷ -> 맑다
-      // Nếu nguyên âm 2 chữ (như 과) -> hiện ㄱ -> 과
-      // Nếu patchim 2 chữ (như 맑) -> hiện 마 -> 맑 (hiện cả 2 chữ patchim)
       function buildProgressiveHintSteps(text) {
         const steps = [];
         let accumulated = '';
@@ -1698,12 +1937,9 @@
             steps.push(accumulated);
           } else {
             const { cho, jung, jong } = decomp;
-            // Bước 1: Hiện phụ âm đầu
             steps.push(accumulated + cho);
-            // Bước 2: Ghép nguyên âm (nguyên âm đơn hay 2 chữ đều hiện cả)
             const syllableNoJong = composeSyllable(cho, jung);
             steps.push(accumulated + syllableNoJong);
-            // Bước 3: Nếu có patchim, hiện luôn cả khối âm tiết kèm patchim (kể cả patchim 2 chữ)
             if (jong) {
               const fullSyllable = composeSyllable(cho, jung, jong);
               steps.push(accumulated + fullSyllable);
@@ -1963,7 +2199,6 @@
         playTTS(currentItem.foreign);
       }
 
-      /* === HỆ THỐNG ĐẾM NGƯỢC TỰ ĐỘNG GỢI Ý CHỮ === */
       function stopHintTimer() {
         if (hintTimerId !== null) {
           clearInterval(hintTimerId);
@@ -2044,7 +2279,6 @@
         }, 1000);
       }
 
-      // Lắng nghe sự kiện người dùng gõ vào ô nhập
       quizAnswer.addEventListener('input', () => {
         if (quizAnswer.value.length > 0) {
           pauseHintTimerOnTyping();
@@ -2058,9 +2292,9 @@
         const cfg = getLangCfg();
         quizBox.classList.remove('answer-correct', 'answer-wrong');
         quizChecked = false;
-        
+
         const isForeignToVi = (quizDirection === 'foreign-vi');
-        
+
         if (quizBlindAudio) {
           quizPrompt.textContent = '🎧 [Đang ẩn từ - Lắng nghe phát âm]';
           quizPrompt.classList.add('is-blind');
@@ -2095,7 +2329,6 @@
         quizProgressFill.style.width = `${roundTotal ? (roundPosition / roundTotal) * 100 : 0}%`;
         updateQuizStats();
 
-        // Bắt đầu đếm giờ gợi ý theo tiến trình âm tiết
         startHintTimer(true);
 
         if (quizBlindAudio || (autoSpeakEnabled && isForeignToVi)) {
@@ -2218,7 +2451,6 @@
       quizReviewMissedBtn.addEventListener('click', startReviewRound);
       quizRestartBtn.addEventListener('click', restartFromBeginning);
 
-      // Chuyển tab giữa Flashcard và Kiểm tra
       flashcardModeBtn.addEventListener('click', () => {
         stopHintTimer();
         activeMode = 'flashcard'; flashcardMode.hidden = false; quizMode.hidden = true;
@@ -2242,8 +2474,8 @@
         }
       });
 
-      // Phím tắt
       document.addEventListener('keydown', (event) => {
+        if (studyApp.hidden) return;
         if (event.ctrlKey || event.altKey || event.metaKey) return;
         if (event.key === 'Escape') {
           if (!settingsModalBackdrop.hidden) closeSettingsModal();
@@ -2290,7 +2522,7 @@
         sidebar.classList.add('is-collapsed');
         sidebarToggleBtn.textContent = '▶';
       }
-    })();
+    };
   </script>
 </body>
 </html>
